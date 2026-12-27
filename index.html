@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FANGZIER · XENO ATLAS — 外星人高维奇观 AI 短视频作品集 × 工作台 × 学员成果展厅</title>
+  <meta name="description" content="8 部外星人高维奇观实机成片、6 位锁脸外星高维导师、自研可视化工作台与 v5.0 纯反重力单窗口产线；去水高清课程站、一步一图飞书 SOP 与逐片诊断的助学交付，以及不同起点学员的真实成果。">
+  <meta name="theme-color" content="#03050B">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="color-scheme" content="dark">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:title" content="FANGZIER · XENO ATLAS 外星人高维奇观作品集">
+  <meta property="og:description" content="把卖点，演成一场外星奇观。">
+  <meta property="og:image" content="./assets/posters/hero_poster.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%2378F5E6' stroke-width='2'/%3E%3Cellipse cx='16' cy='16' rx='15' ry='5' fill='none' stroke='%23F4C873' stroke-width='1.5' transform='rotate(-24 16 16)'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23F4C873'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="./assets/posters/hero_poster.webp" fetchpriority="high">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <canvas id="cosmos" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+  <!-- ============ 顶部导航 ============ -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="FANGZIER 回到顶部">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" /><ellipse cx="16" cy="16" rx="15" ry="5" transform="rotate(-24 16 16)" /><circle class="core" cx="16" cy="16" r="3.6" /></svg>
+      <span class="brand-text"><b>FANGZIER</b><small class="mono">XENO ATLAS · v5.0</small></span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#works" data-nav="works"><i class="mono">I</i>放映厅</a>
+      <a href="#engine" data-nav="engine"><i class="mono">II</i>引擎室</a>
+      <a href="#academy" data-nav="academy"><i class="mono">III</i>助学基建</a>
+      <a href="#crew" data-nav="crew"><i class="mono">IV</i>成果展厅</a>
+    </nav>
+    <button class="btn btn-ghost nav-cta" type="button" data-copy data-intent="learn">
+      <span class="pulse-dot" aria-hidden="true"></span><span class="mono">WeChat</span> Ffzc-great
+    </button>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow mono reveal"><span class="tick"></span>FANGZIER STUDIO · 作品集 × 自研工作台 × 学员成果展厅</p>
+        <h1 id="heroTitle" class="hero-title">
+          <span class="line"><span class="word">把卖点，</span></span>
+          <span class="line"><span class="word">演成一场</span></span>
+          <span class="line"><span class="word glow">外星奇观。</span></span>
+        </h1>
+        <p class="hero-lede reveal">8 部实机有声成片、6 位锁脸外星高维导师、一整条 <b>v5.0 纯反重力单窗口工业产线</b>——以及一群从普通电脑起步、真正把它跑通的学员。</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#works" data-magnet><span>进入放映厅</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4l8 6-8 6z"/></svg></a>
+          <a class="btn btn-line" href="#crew" data-magnet>看学员真实成果</a>
+        </div>
+      </div>
+
+      <div class="portal-wrap" id="portalWrap">
+        <svg class="orbit" viewBox="0 0 600 600" aria-hidden="true">
+          <defs>
+            <linearGradient id="og" x1="0" x2="1"><stop offset="0" stop-color="#78F5E6" stop-opacity=".9"/><stop offset=".5" stop-color="#9C8CFF" stop-opacity=".25"/><stop offset="1" stop-color="#F4C873" stop-opacity=".9"/></linearGradient>
+          </defs>
+          <ellipse cx="300" cy="300" rx="292" ry="96" fill="none" stroke="url(#og)" stroke-width="1"/>
+          <ellipse cx="300" cy="300" rx="250" ry="250" fill="none" stroke="rgba(120,245,230,.12)" stroke-dasharray="2 10"/>
+          <circle class="sat" r="4" fill="#F4C873"><animateMotion dur="14s" repeatCount="indefinite" path="M8,300 a292,96 0 1,0 584,0 a292,96 0 1,0 -584,0"/></circle>
+        </svg>
+        <figure class="portal" id="portal">
+          <video id="heroVideo" class="portal-video" src="./assets/videos/hero_showreel.mp4" poster="./assets/posters/hero_poster.webp" muted loop playsinline webkit-playsinline x5-playsinline autoplay preload="metadata" aria-label="外星人高维奇观 16 秒混剪"></video>
+          <span class="hud hud-tl mono">LIVE // SHOWREEL</span>
+          <span class="hud hud-tr mono"><i class="rec"></i>16s · 1280×720</span>
+          <span class="hud hud-bl mono">1.8–2.8s 视觉脉冲</span>
+          <button class="hud hud-br mono portal-play" type="button" data-play="v01_probiotics">▶ 看有声正片</button>
+          <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+        </figure>
+      </div>
+
+      <div class="ticker" aria-label="生产效率与工程代差">
+        <div class="ticker-track mono">
+          <span>单窗口 <b>1–2 h</b> 交付一条成片</span><span>✦</span>
+          <span><b>0.08 s</b> 提示词机械门禁</span><span>✦</span>
+          <span>微创补音省去 <b>80%+</b> 返工抽卡</span><span>✦</span>
+          <span><b>36</b> 任务并发出片</span><span>✦</span>
+          <span><b>0</b> 次手拉剪映轨道</span><span>✦</span>
+          <span>单日稳定跑通 <b>数百单</b> 带货转化</span><span>✦</span>
+          <span><b>-14 LUFS</b> 全自动响度精剪</span><span>✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 三件事 ============ -->
+    <section class="brief" aria-label="三句话看懂">
+      <p class="eyebrow mono reveal"><span class="tick"></span>TRANSMISSION 000 · 你只需要读懂三件事</p>
+      <ol class="brief-list">
+        <li class="reveal"><a href="#works">
+          <span class="brief-no mono">I</span>
+          <span class="brief-q">我有什么</span>
+          <span class="brief-a">一眼碾压站桩口播的外星高维奇观成片，和一整套自研可视化工作台。</span>
+          <span class="brief-go mono">放映厅 →</span></a></li>
+        <li class="reveal"><a href="#academy">
+          <span class="brief-no mono">II</span>
+          <span class="brief-q">我怎么教、怎么交付</span>
+          <span class="brief-a">一台普通电脑、一个窗口、一句中文启动词；课程站、SOP 与逐片诊断全程托底。</span>
+          <span class="brief-go mono">助学基建 →</span></a></li>
+        <li class="reveal"><a href="#crew">
+          <span class="brief-no mono">III</span>
+          <span class="brief-q">学员拿到了什么</span>
+          <span class="brief-a">从 100W+ 爆款、多品牌合作，到零后期背景与电脑新手的第一批成片。</span>
+          <span class="brief-go mono">成果展厅 →</span></a></li>
+      </ol>
+    </section>
+
+    <!-- ============ I · 放映厅 ============ -->
+    <section class="chapter" id="works" aria-labelledby="worksTitle">
+      <header class="chapter-head">
+        <p class="chapter-no mono reveal">CHAPTER I · 我有什么</p>
+        <h2 id="worksTitle" class="chapter-title reveal">放映厅<span class="thin"> / 8 部实机有声成片</span></h2>
+        <p class="chapter-lede reveal">全部为真实交付的成片。悬停预览微片段，点击进入影院观看正片，同屏核验 16 帧工业质检图与 3:4 真帧封面。</p>
+      </header>
+
+      <div class="filter reveal" role="tablist" aria-label="成片分类" id="worksTabs">
+        <button role="tab" aria-selected="true" data-filter="all">全部 <i class="mono">08</i></button>
+        <button role="tab" aria-selected="false" tabindex="-1" data-filter="commercial">带货剧情 <i class="mono">04</i></button>
+        <button role="tab" aria-selected="false" tabindex="-1" data-filter="drygoods">高维干货 <i class="mono">04</i></button>
+      </div>
+      <div class="works" id="worksGrid"></div>
+
+      <!-- 代差对比 -->
+      <div class="diff" id="diff">
+        <div class="diff-copy">
+          <p class="eyebrow mono reveal"><span class="tick"></span>DIFF SCAN · 同一个卖点，两种导演水准</p>
+          <h3 class="sub-title reveal">拖动这条线，<br>就是<span class="glow">代差</span>。</h3>
+          <dl class="diff-rows">
+            <div class="reveal"><dt class="mono">运镜</dt><dd><s>固定机位，隔桌站桩</s><b>每 1.8–2.8s 景别暴跳 + 奇诡机位</b></dd></div>
+            <div class="reveal"><dt class="mono">脑洞</dt><dd><s>举着盒子念卖点</s><b>体内春运、水晶引擎，卖点变奇观</b></dd></div>
+            <div class="reveal"><dt class="mono">口播</dt><dd><s>平铺念稿，没情绪</s><b>脆快戏精原生口播</b></dd></div>
+            <div class="reveal"><dt class="mono">光影</dt><dd><s>平光灰闷，像监控</s><b>明快高奢商业棚光 + 冷暖反差</b></dd></div>
+          </dl>
+        </div>
+        <div class="compare reveal" id="compare" data-cursor="compare">
+          <img src="./assets/proofs/compare_high_dim.webp" alt="FANGZIER 高维奇观画面" width="1280" height="720" loading="lazy" decoding="async">
+          <div class="compare-before"><img src="./assets/proofs/compare_flat_ai.webp" alt="平庸站桩 AI 画面" width="1280" height="720" loading="lazy" decoding="async"></div>
+          <span class="compare-tag l mono">BEFORE · 平庸 AI</span>
+          <span class="compare-tag r mono">AFTER · 高维奇观</span>
+          <span class="compare-handle" aria-hidden="true"><i>⇆</i></span>
+          <input type="range" min="0" max="100" value="50" id="cmpRange" aria-label="拖动对比平庸 AI 与高维奇观画面">
+        </div>
+      </div>
+
+      <!-- 导师星图 -->
+      <div class="mentors" id="mentors">
+        <div class="mentors-head">
+          <p class="eyebrow mono reveal"><span class="tick"></span>MENTOR CONSTELLATION · 角色资产</p>
+          <h3 class="sub-title reveal">6 位锁脸外星高维导师。<br><span class="dim">换选题、换产品、换账号，脸和声线都不漂移。</span></h3>
+        </div>
+        <div class="mentor-rail" id="mentorRail"></div>
+      </div>
+    </section>
+
+    <!-- ============ II · 引擎室 ============ -->
+    <section class="chapter engine" id="engine" aria-labelledby="engineTitle">
+      <header class="chapter-head">
+        <p class="chapter-no mono reveal">CHAPTER II · 软件护城河</p>
+        <h2 id="engineTitle" class="chapter-title reveal">引擎室<span class="thin"> / 不只是几句提示词</span></h2>
+        <p class="chapter-lede reveal">一整套自研可视化工作台，跑在 v5.0 纯反重力单窗口里：选方向 → 去重与门禁 → 并发出片与补音 → 封面与发布，四站一条线。</p>
+      </header>
+
+      <div class="engine-body">
+        <ol class="stations" id="stations"></ol>
+        <div class="engine-stage" aria-hidden="true">
+          <div class="stage-frame">
+            <div class="stage-bar mono"><span><i></i><i></i><i></i></span><b id="stageLabel">FANGZIER://WORKBENCH/T1</b><em id="stageClock">T+00:00:00</em></div>
+            <div class="stage-screens" id="stageScreens"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="metrics" id="metrics">
+        <div class="metric reveal"><b class="mono">1–2</b><span>h</span><p>单窗口交付一条成片</p></div>
+        <div class="metric reveal"><b class="mono">0.08</b><span>s</span><p>提示词机械门禁全量扫描</p></div>
+        <div class="metric reveal"><b class="mono" data-count="80">80</b><span>%+</span><p>微创补音省去的返工抽卡</p></div>
+        <div class="metric reveal"><b class="mono" data-count="36">36</b><span>并发</span><p>即梦工作台真机同屏任务</p></div>
+        <div class="metric reveal"><b class="mono">0</b><span>次</span><p>手拉剪映轨道</p></div>
+      </div>
+    </section>
+
+    <!-- ============ III · 助学基建 ============ -->
+    <section class="chapter academy" id="academy" aria-labelledby="academyTitle">
+      <header class="chapter-head">
+        <p class="chapter-no mono reveal">CHAPTER III · 我怎么教 · 怎么交付</p>
+        <h2 id="academyTitle" class="chapter-title reveal">只要一台普通电脑，<br><span class="glow">剩下的交给一个窗口。</span></h2>
+        <p class="chapter-lede reveal">底层脚本与参数全部封装进反重力单窗口的中文对话指令：一条启动词自动部署并完成环境体检，审片改片直接说大白话，全程不用手拉剪映轨道。</p>
+      </header>
+
+      <div class="bento">
+        <!-- 一键部署终端 -->
+        <article class="cell cell-term reveal">
+          <header class="cell-head"><span class="mono">01 · AUTO-DEPLOY</span><button class="mini mono" type="button" id="termReplay">↻ 回放</button></header>
+          <h3>一条中文启动词，装齐环境</h3>
+          <p>免找隐藏文件夹、免敲复杂命令。AI 自动拉取技能仓、让你二选一安装版本，再逐项体检亮绿灯。</p>
+          <div class="term mono" id="term" aria-live="polite"></div>
+        </article>
+
+        <!-- 课程站 -->
+        <article class="cell cell-course reveal">
+          <header class="cell-head"><span class="mono">02 · COURSE SITE</span><span class="mono dim" id="lessonTime">00:00 / 16:19</span></header>
+          <h3>去水高清精剪课程站</h3>
+          <p>第 12 课 · 16 分 19 秒单窗口全流程，章节直跳；另有 6 分钟下载登录课与 1 分钟手机扫码网络排障微课。</p>
+          <button class="shot" type="button" data-zoom="./assets/proofs/lesson12_single_window.webp" data-zoom-cap="v5.0 纯反重力单窗口教学真机：左侧工作台、中间大白话审片、右侧同窗看成片" data-cursor="zoom">
+            <img src="./assets/proofs/lesson12_single_window.webp" alt="单窗口三栏教学真机截图" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="shot-tag mono">⌕ 单窗口三栏真机</span>
+          </button>
+          <div class="scrub" id="scrub"><i id="scrubHead"></i></div>
+          <div class="chapters" id="chapters" role="list"></div>
+          <ul class="lessons">
+            <li><b>第 12 课 · 单窗口全流程精剪课</b><span>16:19</span></li>
+            <li><b>反重力下载登录课</b><span>06 min</span></li>
+            <li><b>手机扫码网络排障微课</b><span>01 min</span></li>
+          </ul>
+        </article>
+
+        <!-- 报错秒搜 -->
+        <article class="cell cell-kb reveal">
+          <header class="cell-head"><span class="mono">03 · ERROR SEARCH</span><span class="mono dim">高频卡点急救包</span></header>
+          <h3>报错秒搜</h3>
+          <label class="search"><span class="mono">/</span><input id="kbInput" type="search" placeholder="试试搜：C 盘、超时、字幕…" autocomplete="off" enterkeyhint="search"></label>
+          <ul class="kb" id="kbList" aria-live="polite"></ul>
+        </article>
+
+        <!-- SOP 复制词 -->
+        <article class="cell cell-sop reveal">
+          <header class="cell-head"><span class="mono">04 · FEISHU SOP</span><span class="mono dim">一步一图</span></header>
+          <h3>新手会踩的坑，提前写成复制词</h3>
+          <div class="sop" id="sopList"></div>
+        </article>
+
+        <!-- 指南 -->
+        <article class="cell cell-guide reveal">
+          <header class="cell-head"><span class="mono">05 · TOOL GUIDE</span></header>
+          <h3>《AI 工具选型避坑指南》</h3>
+          <p>30 秒快速结论 + 额度透明对比，第一天就避开踩坑。</p>
+          <button class="shot shot-tall" type="button" data-zoom="./assets/proofs/guide_tools.webp" data-zoom-cap="专属《AI 工具选型避坑指南》" data-cursor="zoom">
+            <img src="./assets/proofs/guide_tools.webp" alt="AI 工具选型避坑指南页面" width="1400" height="1047" loading="lazy" decoding="async">
+          </button>
+        </article>
+
+        <!-- 诊断与商务 -->
+        <article class="cell cell-care reveal">
+          <header class="cell-head"><span class="mono">06 · CARE</span></header>
+          <h3>不只带通出片，<br>还帮你把片子做好、接到合作</h3>
+          <div class="care">
+            <div><b class="mono">DIAG · 交流群逐片诊断</b><ul><li>前 3 秒冲突钩子够不够狠</li><li>运镜脉冲与节奏有没有拖</li><li>3:4 真帧封面点击率</li></ul></div>
+            <div><b class="mono">BIZ · 品牌商务建联指路</b><ul><li>去选品广场找同款品类</li><li>主动建联品牌商务的思路</li><li>视频号挂车与抖音合作两条路</li></ul></div>
+          </div>
+        </article>
+
+        <!-- 持续升级 -->
+        <article class="cell cell-sync reveal">
+          <header class="cell-head"><span class="mono">07 · CONTINUOUS SYNC</span></header>
+          <h3>老成员一路同步升级到 v5.0</h3>
+          <ol class="evo">
+            <li><span class="mono">EARLY</span><b>多窗口手动搬运</b></li>
+            <li><span class="mono">V3–V4</span><b>工作台可视化 + 机械门禁</b></li>
+            <li class="now"><span class="mono">V5.0</span><b>纯反重力单窗口</b></li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ IV · 成果展厅 ============ -->
+    <section class="chapter crew" id="crew" aria-labelledby="crewTitle">
+      <header class="chapter-head">
+        <p class="chapter-no mono reveal">CHAPTER IV · 学员得到了什么</p>
+        <h2 id="crewTitle" class="chapter-title reveal">成果展厅<span class="thin"> / 不同起点，真实投影</span></h2>
+        <p class="chapter-lede reveal">每份档案写清三件事：TA 从哪里起步、跑出了什么、我具体帮 TA 跨过了哪些卡点。总有一条轨迹，和你的起点相近。</p>
+      </header>
+      <div class="filter reveal" role="tablist" aria-label="学员起点" id="crewTabs">
+        <button role="tab" aria-selected="true" data-filter="all">全部 <i class="mono">06</i></button>
+        <button role="tab" aria-selected="false" tabindex="-1" data-filter="commerce">品牌合作与带货</button>
+        <button role="tab" aria-selected="false" tabindex="-1" data-filter="viral">爆款流量破圈</button>
+        <button role="tab" aria-selected="false" tabindex="-1" data-filter="newbie">零基础 / 新手起步</button>
+      </div>
+      <div class="crew-grid" id="crewGrid"></div>
+      <p class="fine reveal">* 学员信息均已脱敏，成果为个人真实反馈，受账号基础、执行投入与平台环境影响，不构成任何收益承诺。</p>
+    </section>
+
+    <!-- ============ 通讯频道 ============ -->
+    <section class="contact" id="contact" aria-labelledby="contactTitle">
+      <div class="contact-core">
+        <div class="beacon" aria-hidden="true"><i></i><i></i><i></i></div>
+        <p class="eyebrow mono reveal"><span class="tick"></span>OPEN CHANNEL · 剩下的问题，我们私聊</p>
+        <h2 id="contactTitle" class="contact-title reveal">想学、想合作，<br>都从一句<span class="glow">你好</span>开始。</h2>
+        <p class="contact-lede reveal">合作方式、接入细节与学习路径，统一在微信里按你的起点一对一说清楚。</p>
+        <button class="wx reveal" type="button" data-copy data-intent="learn" data-magnet>
+          <span class="mono wx-k">WECHAT · 点击复制</span>
+          <span class="wx-id mono">Ffzc-great</span>
+        </button>
+        <div class="intents reveal">
+          <button class="intent" type="button" data-copy data-intent="learn">
+            <span class="mono">FOR CREATORS</span><b>我想学这套工作流</b><small>新手、在做账号、想升级 v5.0 都可以</small>
+          </button>
+          <button class="intent" type="button" data-copy data-intent="brand">
+            <span class="mono">FOR BRANDS</span><b>我是品牌 / 商家，想聊合作</b><small>外星人剧情内容、带货素材与联营</small>
+          </button>
+        </div>
+      </div>
+
+      <div class="faq">
+        <h3 class="sub-title reveal">常见疑问</h3>
+        <details class="reveal"><summary>没学过代码和剪辑，只有一台普通电脑，能学会吗？</summary>
+          <p>能。复杂的脚本与参数都封装进了反重力单窗口的中文对话指令：装机靠一条启动词自动部署 + 环境体检亮绿灯；学习有去水高清实操视频（第 12 课 16:19 全流程，章节直跳）和一步一图飞书 SOP；卡住了截图丢给 AI，或发到群里立刻定位。</p></details>
+        <details class="reveal"><summary>之前咨询过，这次 v5.0 单窗口到底省了多少事？</summary>
+          <p>以前要在四五个软件和剪映之间来回切窗口、搬文件；现在一个窗口里：左侧挂载即梦出片与抖音发布工作台，中间大白话提修改意见，右侧同窗看成片。单句返修从整幕重跑变成 4–5 秒微创补音，省去 80%+ 返工抽卡；精剪、响度、字幕全自动。老成员一路同步到 v5.0。</p></details>
+        <details class="reveal"><summary>和网上的提示词课有什么本质区别？</summary>
+          <p>提示词课给的是“几句话”，这里交付的是一整条跑通验证过的产线：爆款雷达选题 → 控度去重 → 0.08s 机械门禁 → 并发出片与微创补音 → 全自动精剪 → 真帧锁人封面与多号发布，外加 6 位锁脸导师、课程站、SOP 和逐片诊断。</p></details>
+        <details class="reveal"><summary>外星人赛道越来越多人做，怎么防同质化？</summary>
+          <p>三层防线：① 爆款骨架控度去重，文本重合率压到 15%–25%，比喻载体 100% 替换；② 同品视觉道具互斥，新片自动避开历史道具；③ 6 位锁脸导师 + 每部片独立设计的高维奇观，画面本身就是辨识度。</p></details>
+        <details class="reveal"><summary>视频号和抖音能用同一套吗？</summary>
+          <p>能。同一条成片可按平台分别出带货挂车干净封面或干货高点击标题封面；学员中已有抖音与视频号双平台同步分发的案例。</p></details>
+        <details class="reveal"><summary>合作方式和接入细节在哪里了解？</summary>
+          <p>统一在微信 <b class="mono">Ffzc-great</b> 一对一沟通。告诉我你的起点、赛道和目标，我会把适合你的路径直接说清楚。</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-row">
+      <span class="brand-text"><b>FANGZIER</b><small class="mono">XENO ATLAS · v5.0</small></span>
+      <span class="mono dim">SINGLE-WINDOW // 0.08s GATE // -14.0 LUFS</span>
+    </div>
+    <p class="fine">成片与截图均为真实素材；学员信息已脱敏，所述成果为个人真实反馈，不构成任何收益承诺。© 2026 FANGZIER</p>
+  </footer>
+
+  <!-- 移动端底部舱 -->
+  <div class="dock" id="dock">
+    <a class="dock-btn" href="#works">▶ 看成片</a>
+    <button class="dock-btn dock-main" type="button" data-copy data-intent="learn">复制微信 Ffzc-great</button>
+  </div>
+
+  <!-- ============ 影院 ============ -->
+  <dialog class="dlg cinema" id="cinema" aria-labelledby="cinemaTitle">
+    <div class="cinema-inner">
+      <header class="dlg-head">
+        <span class="mono" id="cinemaNo">FILM 01 / 08</span>
+        <button class="dlg-x" type="button" data-close aria-label="关闭影院">✕</button>
+      </header>
+      <div class="cinema-stage">
+        <div class="cinema-views">
+          <div class="view is-active" data-view="film"><video id="cinemaVideo" controls playsinline webkit-playsinline x5-playsinline preload="none"></video></div>
+          <div class="view" data-view="qa"><img id="cinemaQa" alt="16 帧工业质检总图" loading="lazy" decoding="async"></div>
+          <div class="view" data-view="cover"><img id="cinemaCover" alt="3:4 真帧锁人封面" loading="lazy" decoding="async"></div>
+        </div>
+        <aside class="cinema-side">
+          <p class="mono cinema-code" id="cinemaCode"></p>
+          <h3 id="cinemaTitle"></h3>
+          <p class="cinema-cast" id="cinemaCast"></p>
+          <div class="seg" role="group" aria-label="切换视图">
+            <button type="button" data-stage="film" aria-pressed="true">▶ 正片</button>
+            <button type="button" data-stage="qa" aria-pressed="false">16 帧质检</button>
+            <button type="button" data-stage="cover" aria-pressed="false">3:4 封面</button>
+          </div>
+          <dl class="dossier" id="cinemaDossier"></dl>
+          <div class="cinema-nav">
+            <button type="button" class="btn btn-line" id="cinemaPrev">← 上一部</button>
+            <button type="button" class="btn btn-line" id="cinemaNext">下一部 →</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="dlg zoom" id="zoom" aria-label="高清核验">
+    <button class="dlg-x" type="button" data-close aria-label="关闭">✕</button>
+    <img id="zoomImg" alt="">
+    <p class="zoom-cap" id="zoomCap"></p>
+  </dialog>
+
+  <dialog class="dlg comm" id="comm" aria-labelledby="commTitle">
+    <button class="dlg-x" type="button" data-close aria-label="关闭">✕</button>
+    <p class="mono comm-k" id="commK">CREATOR // 想学这套工作流</p>
+    <h3 id="commTitle">微信号已复制</h3>
+    <p class="comm-id mono" id="commId">Ffzc-great</p>
+    <p class="comm-memo">添加时备注：<b id="commMemo">外星人工作流</b></p>
+    <p class="mono comm-sub">不知道怎么开口？点一句直接复制：</p>
+    <ul class="topics" id="commTopics"></ul>
+    <div class="comm-actions">
+      <button class="btn btn-line" type="button" id="commRecopy">再复制一次微信号</button>
+      <button class="btn btn-primary" type="button" data-close>去微信添加</button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/data.js" defer></script>
+  <script src="./js/fx.js" defer></script>
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
